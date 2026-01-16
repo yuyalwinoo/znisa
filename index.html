@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="border-animation.css">
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <nav class="box header">
+        <a href="#home" class="logo">
+            <img src="./images/logo.png" alt="logo"/>
+            <span class="text-md">znisa</span>
+        </a>
+        <div class="menu-box">
+            <div class="menu">
+                <a href="#home" class="bg-img">
+                    <i class="fa-solid fa-house"></i>
+                </a>
+
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact me</a>
+            </div>
+        </div>
+        
+        <div class="sign-up">
+            <button class="btn-primary">Hire me</button>
+            <button class="btn-user"><i class="fa-regular fa-user"></i></button>
+        </div>
+
+        <div class="hamburger" onclick="toggleMenu()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <button class="close-btn" id="closeMenu" onclick="toggleMenu()">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <a href="#about" class="mobile-link"><p>About</p></a>
+            <a href="#projects" class="mobile-link"><p>Projects</p></a>
+            <a href="#contact" class="mobile-link"><p>Contact me</p></a>
+
+            <button class="btn-primary">Hire me</button>
+            <button class="btn-user"><i class="fa-regular fa-user"></i></button>
+        </div>
+    </nav>
+
+    <section class="box hero-grid" id="home">
+        <div class="hero-content">
+            <h1 class="text-md">I design and build clean websites</h1>
+            <p class="text-xs">
+            Write anything here something about yourself to showcase what actually
+            you doing or targeting etc.
+            </p>
+            <div>
+                <button class="btn-primary">Hire me</button>
+            </div>
+        </div>
+    </section>
+
+
+    <div class="marquee-box">
+        <div class="marquee-inner">
+            <p>Framer</p>
+            <img src="./images/22.png" alt="22"/>
+            <p>Webflow</p>
+            <img src="./images/22.png" alt="22"/>
+            <p>Figma</p>
+            <img src="./images/22.png" alt="22"/>
+            <p>Notion</p>
+            <img src="./images/22.png" alt="22"/>
+            <p>Framer</p>
+            <img src="./images/22.png" alt="22"/>
+            <p>Webflow</p>
+            <img src="./images/22.png" alt="22"/>
+            <p>Figma</p>
+            <img src="./images/22.png" alt="22"/>
+            <p>Notion</p>
+            <img src="./images/22.png" alt="22"/>
+            <p>Framer</p>
+            <img src="./images/22.png" alt="22"/>
+            <p>Webflow</p>
+            <img src="./images/22.png" alt="22"/>
+            <p>Figma</p>
+            <img src="./images/22.png" alt="22"/>
+            <p>Notion</p>
+        </div>
+    </div>
+
+    <div class="box" id="about">
+        <h2>
+            <span class="text-lg">My Process to design</span>
+            <img src="./images/star.png" alt="star"/>
+        </h2>
+
+        <div>
+            <div class="design-box justify-center items-stretch">
+                <div class="flex-col justify-center items-center">
+                    <div class="rounded-number">1</div>
+                    <div class="divider"></div>
+                </div>
+                <div>
+                    <img src="./images/Ellipse 17.png" alt="'Ellipse 17" width="56px" height="56px"/>
+                    <p class="text-md">Step 1: Product design Research</p>
+                    <p class="text-sm">This initial step involves a systematic and thorough exploration of the market landscape, user needs, and existing solutions.</p>
+                    <button class="btn-primary-outline">See Examples</button>
+                </div>
+            </div>
+
+            <div class="design-box justify-center items-stretch">
+                <div class="flex-col justify-center items-center">
+                    <div class="rounded-number">2</div>
+                    <div class="divider"></div>
+                </div>
+                <div>
+                    <img src="./images/Ellipse 17.png" class="rotate-90" alt="'Ellipse 17" width="56px" height="56px"/>
+                    <p class="text-md">Step 2: UI design in figma</p>
+                    <p class="text-sm">This initial step involves a systematic and thorough exploration of the market landscape, user needs, and existing solutions.</p>
+                </div>
+            </div>
+
+            <div class="design-box">
+                <div class="flex-col">
+                    <div class="rounded-number">3</div>
+                </div>
+                <div>
+                    <img src="./images/Ellipse 17.png" class="rotate-180" alt="'Ellipse 17" width="56px" height="56px"/>
+                    <p class="text-md">Step 1: No-code develop in webflow</p>
+                    <p class="text-sm">This initial step involves a systematic and thorough exploration of the market landscape, user needs, and existing solutions.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="box" id="projects">
+        <h2>
+            <span class="text-lg">Some Featured projects</span>
+            <img src="./images/star.png" alt="star"/>
+        </h2>
+
+        <div>
+            <div class="project-box justify-center items-center">
+                <div class="project-item"></div>
+                <div>
+                    <div class="project-number">1</div>
+                    <span class="text-lg">Project Name</span>
+                </div>
+            </div>
+
+            <div class="project-box justify-center items-center">
+                <div class="project-item"></div>
+                <div>
+                    <div class="project-number">2</div>
+                    <span class="text-lg">Project Name</span>
+                </div>
+            </div>
+
+            <div class="project-box justify-center items-center">
+                <div class="project-item"></div>
+                <div>
+                    <div class="project-number">3</div>
+                    <span class="text-lg">Project Name</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="box">
+        <h2>
+            <span class="text-lg">Client testimonials</span>
+            <img src="./images/star.png" alt="star"/>
+        </h2>
+      
+        <div class="client-grid">
+            <div class="client-item fancy">
+                <div class="client-content">
+                    <div class="flex justify-between items-center">
+                        <div class="flex items-center">
+                            <div class="user-profile">
+                                <i class="fa-regular fa-user"></i>
+                            </div>
+                            <div class="client-info">
+                                <div class="text-md">Client Name.</div>
+                                <div class="text-xs">Product Designer</div>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="./images/“.png" alt="." width="35px"/>
+                        </div>
+                    </div>
+                    <div>
+                        s simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 
+                    </div>
+                </div>
+            </div>
+
+            <div class="client-item fancy">
+                <div class="client-content">
+                    <div class="flex justify-between items-center">
+                        <div class="flex items-center">
+                            <div class="user-profile">
+                                <i class="fa-regular fa-user"></i>
+                            </div>
+                            <div class="client-info">
+                                <div class="text-md">Client Name.</div>
+                                <div class="text-xs">Product Designer</div>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="./images/“.png" alt="." width="35px"/>
+                        </div>
+                    </div>
+                    <div>
+                        s simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="client-item fancy">
+                <div class="client-content">
+                    <div class="flex justify-between items-center">
+                        <div class="flex items-center">
+                            <div class="user-profile">
+                                <i class="fa-regular fa-user"></i>
+                            </div>
+                            <div class="client-info">
+                                <div class="text-md">Client Name.</div>
+                                <div class="text-xs">Product Designer</div>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="./images/“.png" alt="." width="35px"/>
+                        </div>
+                    </div>
+                    <div>
+                        s simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 
+                    </div>
+                </div>
+            </div>
+
+            <div class="client-item fancy">
+                <div class="client-content">
+                    <div class="flex justify-between items-center">
+                        <div class="flex items-center">
+                            <div class="user-profile">
+                                <i class="fa-regular fa-user"></i>
+                            </div>
+                            <div class="client-info">
+                                <div class="text-md">Client Name.</div>
+                                <div class="text-xs">Product Designer</div>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="./images/“.png" alt="." width="35px"/>
+                        </div>
+                    </div>
+                    <div>
+                        s simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="box" id="contact">
+        <div class="idea-box">
+            <div class="idea-item">
+                <h2>
+                    <span class="text-lg">Have idea about project?</span>
+                    <img src="./images/star.png" alt="star"/>
+                </h2>
+                <p class="text-sm">Write anything here something about yourself to showcase what actually you doing or targeting etc.</p>
+                <div>
+                    <button class="btn-primary">Send us a message</button>
+                </div>
+            </div>
+            <div class="frame-grid">
+                <img src="./images/Frame 1597884173.png" alt="frame" width="400px" height="400px"/>
+            </div>
+        </div>
+    </div>
+
+
+    <footer class="box">
+        <a href="#home" class="logo">
+            <img src="./images/logo.png" alt="logo"/>
+            <span class="text-md">znisa</span>
+        </a>
+        <div class="menu-box">
+            <div class="menu">
+                <img src="./images/pajamas_x.png" alt="x" class="bg-img"/>
+                <img src="./images/icon-park-outline_dribble.png" alt="browse" class="bg-img"/>
+                <img src="./images/ri_instagram-line.png" alt="instagram" class="bg-img"/>
+                <img src="./images/mingcute_facebook-line.png" alt="facebook" class="bg-img"/>
+            </div>
+        </div>
+        
+        <div class="sign-up">
+            <button class="btn-primary">Hire me</button>
+            <button class="btn-user"><i class="fa-regular fa-user"></i></button>
+        </div>
+    </footer>
+
+<script src="./index.js" defer></script>
+</body>
+</html>

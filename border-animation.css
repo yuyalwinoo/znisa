@@ -1,0 +1,56 @@
+.client-item.fancy {
+    --offset: 3px;
+    background: #101111;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    padding: 1rem;
+    z-index: 0;
+}
+
+/* Rotating conic gradient border - only visible on hover */
+.client-item.fancy::before { 
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(1.4);
+    aspect-ratio: 1;
+    width: 100%;
+    background: conic-gradient(transparent 270deg, white, transparent);
+    z-index: 0;
+    opacity: 0; /* hidden by default */
+    transition: opacity 0.3s ease;
+}
+
+/* Animate on hover */
+.client-item.fancy:hover::before {
+    opacity: 1;
+    animation: rotate 2s linear infinite;
+}
+
+/* Inner overlay to cover content area */
+.client-item.fancy::after {
+    content: '';
+    background: inherit;
+    border-radius: inherit;
+    position: absolute;
+    inset: var(--offset);
+    z-index: 1;
+}
+
+/* Content on top of the overlay */
+.client-item .client-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* Rotation keyframes */
+@keyframes rotate {
+    from {
+        transform: translate(-50%, -50%) scale(1.4) rotate(0turn);
+    }
+    to {
+        transform: translate(-50%, -50%) scale(1.4) rotate(1turn);
+    }
+}
